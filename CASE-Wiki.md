@@ -23,4 +23,9 @@ Decision:
 * Adoption?
   * Roles/scope - link here to full guide
 
-Workflow
+# Contribution
+## Ontology
+* Workflow (communication, labels, etc)
+
+## Mapping
+* Workflow (communication, labels, etc)
