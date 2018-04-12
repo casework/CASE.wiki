@@ -3,6 +3,7 @@
 CASE is...
 
 Links:
+* CASE Website[https://sites.google.com/view/casework/home]
 * CASE intro video/slides (website link)
 * Mailing list subscription (website link)
 * List of core community members (website link)
