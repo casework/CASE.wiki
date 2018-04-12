@@ -11,15 +11,19 @@ Links:
 # I have a question!
 1. First, make sure you ask yourself what is the scope of your task? (link to next section)
 
-2. Check the issues (how? labels, users, etc.)
+2. Check the issues (how? labels/milestones, filtering, etc.)
 
 # What are you interested in?
 
 Decision:
 * Contributing?
+
 ** Ontology (roles/scope) - link here to full guide
+
 ** Mapping (roles/scope) - link here to full guide
+
 * Adoption?
+
 ** Roles/scope - link here to full guide
 
 Workflow
