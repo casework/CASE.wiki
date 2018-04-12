@@ -17,10 +17,10 @@ Links:
 
 Decision:
 * Contributing?
- * Ontology (roles/scope) - link here to full guide
- * Mapping (roles/scope) - link here to full guide
+  * Ontology (roles/scope) - link here to full guide
+  * Mapping (roles/scope) - link here to full guide
 
 * Adoption?
- * Roles/scope - link here to full guide
+  * Roles/scope - link here to full guide
 
 Workflow
