@@ -18,4 +18,4 @@ Decision:
 
 * Adoption?
   * Roles/scope
-  * [Full Guide](../Adoption)
+  * [Full Guide](Adoption)
