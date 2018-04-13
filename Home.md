@@ -1,8 +1,10 @@
 # What is CASE and why use it?
 
-{Short CASE description} CASE is...
+Cyber-investigation Analysis Standard Expression (CASE) is a community-developed specification language, which is intended to serve the needs of the broadest possible range of cyber-investigation domains, including digital forensic science, incident response, counter-terrorism, criminal justice, forensic intelligence and situational awareness.
 
-See the [website](https://sites.google.com/view/casework/uses) for use cases.
+The primary motivation for CASE is interoperability - to advance the exchange of cyber-investigation information between tools and organizations. CASE aligns with and extends the Unified Cyber Ontology (UCO).
+
+See the website for [use cases](https://sites.google.com/view/casework/uses).
 
 
 
