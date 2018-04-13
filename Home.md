@@ -12,10 +12,14 @@ See the [website](https://sites.google.com/view/casework/uses) for use cases.
 # What are you interested in?
 
 Decision:
-* Contributing?
-  * Ontology (roles/scope) - link here to full guide
-  * Mapping (roles/scope) - link here to full guide
+* Ontology Contribution
+  * Roles/scope
+  * [Full Guide](Ontology-Contribution)
 
-* Adoption?
+* Mapping Contribution
+  * Roles/scope
+  * [Full Guide](Mapping-Contribution)
+
+* Adoption
   * Roles/scope
   * [Full Guide](Adoption)
