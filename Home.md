@@ -4,8 +4,13 @@
 
 See the [website](https://sites.google.com/view/casework/uses) for use cases.
 
+
+
 # I have a question!
-1. First, determine the scope of your task? (link to next section)
+
+Before you post a Github issue or email the private list:
+
+1. First, [determine the scope](#what-are-you-interested-in) of your task.
 
 2. Check the issues (how? labels/milestones, filtering, etc.)
 
