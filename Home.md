@@ -10,11 +10,11 @@ See the website for [use cases](https://sites.google.com/view/casework/uses).
 
 # I have a question!
 
-Before you post a Github issue or email the private list:
+Before you post a Github issue or email the private list go through this list:
 
-1. First, [determine the scope](#what-are-you-interested-in) of your task.
+1. [Determine the scope](#what-are-you-interested-in) of your task.
 
-2. Check the issues (how? labels/milestones, filtering, etc.)
+2. Check the [Issues tab](../issues)
 
 # What are you interested in?
 
