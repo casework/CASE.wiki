@@ -12,9 +12,9 @@ See the website for [use cases](https://sites.google.com/view/casework/uses).
 
 Before you post a Github issue or email the private list go through this list:
 
-1. [Determine the scope](#what-are-you-interested-in) of your task.
+1. [Determine the scope](#what-are-you-interested-in) of your task. It is not necessary for most parties to be involved in all parts 
 
-2. Check the [Issues tab](../issues)
+2. Familiarize yourself with the [labels](../labels) and search the [Issues tab](../issues). Note that all but the red `Project` labels are found in all ucoProject repositories. 
 
 # What are you interested in?
 
