@@ -19,7 +19,8 @@ Before you post a Github issue or email the private list go through this list:
 
 # What are you interested in?
 
-Decision:
+It's likely you don't need to know everything about the ontology if you are focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the information most relevant to your purpose.
+
 * Ontology Contribution
   * Roles/scope
   * [Full Guide](Ontology-Contribution)
