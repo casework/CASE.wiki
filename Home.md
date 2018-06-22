@@ -1,3 +1,5 @@
+# **This Wiki is being drafted and is not "stable" yet.**
+
 # What is CASE and why use it?
 
 Cyber-investigation Analysis Standard Expression (CASE) is a community-developed specification language, which is intended to serve the needs of the broadest possible range of cyber-investigation domains, including digital forensic science, incident response, counter-terrorism, criminal justice, forensic intelligence and situational awareness.
@@ -11,18 +13,9 @@ The image below shows some of the main obstacles, how they will be approached ([
 ![CASE-UCO Roadmap](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v1.jpg)
 
 
-# I have a question!
+# Before you get started, determine your scope:
 
-Before you post a Github issue or email the private list go through this list:
-
-1. [Determine the scope](#what-are-you-interested-in) of your task. It is not necessary for most parties to understand all aspects of the ontology, mapping methods, and supporting tools.
-
-2. Familiarize yourself with the [labels](../labels) and search the [Issues tab](../issues).
-*Note that all but the red `Project` labels are found in all [`ucoProject`](https://github.com/ucoProject) repositories.*
-
-# What are you interested in?
-
-It's likely you don't need to know everything about the ontology if you are focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the information most relevant to your purpose.
+It's likely you don't need to know everything about the ontology if you are focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the pertinent guide to further understand the organization and workflow of participating in the CASE community.
 
 * Ontology Contribution
   * Roles/scope
@@ -35,3 +28,13 @@ It's likely you don't need to know everything about the ontology if you are focu
 * Adoption
   * Roles/scope
   * [Full Guide](Adoption)
+
+
+# I have a question!
+
+Before you post a Github issue or send an email go through these steps:
+
+1. [Determine the scope](#what-are-you-interested-in) of your task. It is not necessary for most parties to understand all aspects of the ontology, mapping methods, and supporting tools.
+
+2. Familiarize yourself with the [labels](../labels) and search the [Issues tab](../issues).
+*Note that all but the red `Project` labels are found in all [`ucoProject`](https://github.com/ucoProject) repositories.*
