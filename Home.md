@@ -13,7 +13,7 @@ The image below shows some of the main obstacles, how they will be approached ([
 ![CASE-UCO Roadmap](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v1.jpg)
 
 
-# Before you get started, determine your scope:
+# Determine scope and get started:
 
 It's likely you don't need to know everything about the ontology if you are focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the pertinent guide to further understand the organization and workflow of participating in the CASE community.
 
