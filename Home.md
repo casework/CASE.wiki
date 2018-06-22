@@ -15,9 +15,10 @@ The image below shows some of the main obstacles, how they will be approached ([
 
 # Determine scope and get started:
 
-It's likely you don't need to know everything about the ontology if you are focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the pertinent guide to further understand the organization and workflow of participating in the CASE community.
+It's likely unnecessary to know everything about the ontology if focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the pertinent guide to further understand the organization and workflow of participating in the CASE community.
 
 Afterward, request to join the community by emailing cyberinvestigationexpress@gmail.com.
+You will be added to the respective Github Team and communication resources.
 
 * Ontology Contribution
   * Roles/scope
