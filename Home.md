@@ -17,6 +17,8 @@ The image below shows some of the main obstacles, how they will be approached ([
 
 It's likely you don't need to know everything about the ontology if you are focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the pertinent guide to further understand the organization and workflow of participating in the CASE community.
 
+Afterward, request to join the community by emailing cyberinvestigationexpress@gmail.com.
+
 * Ontology Contribution
   * Roles/scope
   * [Full Guide](Ontology-Contribution)
@@ -32,9 +34,9 @@ It's likely you don't need to know everything about the ontology if you are focu
 
 # I have a question!
 
-Before you post a Github issue or send an email go through these steps:
+Before you post a Github issue or send an email ensure you've done this checklist:
 
-1. [Determine the scope](#what-are-you-interested-in) of your task. It is not necessary for most parties to understand all aspects of the ontology, mapping methods, and supporting tools.
+1. [Determined scope](#what-are-you-interested-in) of your task. It is not necessary for most parties to understand all aspects of the ontology, mapping methods, and supporting tools.
 
 2. Familiarize yourself with the [labels](../labels) and search the [Issues tab](../issues).
 *Note that all but the red `Project` labels are found in all [`ucoProject`](https://github.com/ucoProject) repositories.*
