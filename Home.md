@@ -16,22 +16,28 @@ See the website for [use cases](https://sites.google.com/view/casework/uses) and
 
 # Determine scope and get started:
 
-It's likely unnecessary to know everything about the ontology if focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the pertinent guide to further understand the organization and workflow of participating in the CASE community.
+It's likely unnecessary to know everything about the ontology if focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the pertinent guide to further understand the details, organization, and workflow of participating in the CASE community.
 
 Afterward, request to join the community by emailing cyberinvestigationexpress@gmail.com.
-You will be added to the respective Github Team and communication resources.
+You will be added to the respective Github Team and resources.
 
-* Ontology Contribution
-  * Roles/scope
-  * [Full Guide](Ontology-Contribution)
+* Ontologists
+  * Responsibilities
+    * have a deep understanding of the goals of CASE and how representing information differently best achieves them
+    * add/modify the objects/properties in the Natural Language Glossary based on gaps, ambiguities, and improvements noted by Mappers
+  * [Ontology Guide](Ontology-Contribution)
 
-* Mapping Contribution
-  * Roles/scope
-  * [Full Guide](Mapping-Contribution)
+* Mappers
+  * Responsibilities
+    * have an understanding of which CASE objects should be used to represent which types of information
+    * work with Adopters to map the internal/proprietary objects from their tools to the correct CASE objects
+  * [Mapping Guide](Mapping-Contribution)
 
-* Adoption
-  * Roles/scope
-  * [Full Guide](Adoption)
+* Adopters
+  * Responsibilities
+    * have an understanding of their use cases and work with Mappers to create a CASE mapping of their tools
+    * integrate the CASE API into their tool to export data in a way that reflects the tool mappings and results in proper JSON-LD (the default format)
+  * [Adoption Guide](Adoption)
 
 
 # I have a question!
