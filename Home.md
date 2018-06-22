@@ -6,6 +6,8 @@ The primary motivation for CASE is interoperability - to advance the exchange of
 
 See the website for [use cases](https://sites.google.com/view/casework/uses).
 
+The image below shows some of the main obstacles, how they will be approached.
+![CASE-UCO Roadmap](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v1.jpg)
 
 
 # I have a question!
