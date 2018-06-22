@@ -9,6 +9,6 @@ Members of this team are responsible for:
 * adding/modifying objects to the Natural Language Glossary
 * adding/modifying properties and specifying their programmatic type/format
 
-## Workflow
+# Workflow
 * communication
 * labels
