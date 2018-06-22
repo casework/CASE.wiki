@@ -16,7 +16,7 @@ See the website for [use cases](https://sites.google.com/view/casework/uses) and
 
 # Determine scope and get started:
 
-It's likely unnecessary to know everything about the ontology if focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the pertinent guide to further understand the details, organization, and workflow of participating in the CASE community.
+It's unnecessary to know everything about the ontology if focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the pertinent guide to further understand the details, organization, and workflow of participating in the CASE community under that role.
 
 Afterward, request to join the community by emailing cyberinvestigationexpress@gmail.com.
 You will be added to the respective Github Team and resources.
@@ -25,18 +25,24 @@ You will be added to the respective Github Team and resources.
   * Responsibilities
     * have a deep understanding of the goals of CASE and how representing information differently best achieves them
     * add/modify the objects/properties in the Natural Language Glossary based on gaps, ambiguities, and improvements noted by Mappers
+    * review and approve ontology proposals put forth via Github issues (proposals have a default voting duration of 2 months for the CASE community to vote on which option they support for the data representation)
   * [Ontology Guide](Ontology-Contribution)
 
 * Mappers
   * Responsibilities
     * have an understanding of which CASE objects should be used to represent which types of information
     * work with Adopters to map the internal/proprietary objects from their tools to the correct CASE objects
+    * note inadequacies for Ontologists to review
+    * guide Adopters to use namespaces appropriately
+    * create Github issues for inadequacies so that CASE community discussion can occur (discussions continue until possible options are identified for representing the data, then a proposal is created in another Github issue)
   * [Mapping Guide](Mapping-Contribution)
 
 * Adopters
   * Responsibilities
     * have an understanding of their use cases and work with Mappers to create a CASE mapping of their tools
-    * integrate the CASE API into their tool to export data in a way that reflects the tool mappings and results in proper JSON-LD (the default format)
+    * integrate the CASE API into their tool to export data in proper JSON-LD (the default format)
+    * submit Github issues for bugs in the CASE API and support tools
+    * partake in discussions on Github issues concerning data representation as CASE community members
   * [Adoption Guide](Adoption)
 
 
