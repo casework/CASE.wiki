@@ -8,9 +8,10 @@ The primary motivation for CASE is interoperability - to advance the exchange of
 
 See the website for [use cases](https://sites.google.com/view/casework/uses).
 
+
 ![CASE-UCO Roadmap](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v1.jpg)
 
-{ [PDF version here](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v1.pdf) }.
+{ [PDF version of above roadmap](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v1.pdf) }
 
 
 # Determine scope and get started:
