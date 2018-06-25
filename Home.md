@@ -21,7 +21,7 @@ You will be added to the respective Github Team and resources.
 
 ### Ontologists
   * Responsibilities
-    * _**Have a deep understanding**_ of the goals of CASE and how representing information differently best achieves them
+    * _**Have a _deep_ understanding**_ of the goals of CASE and how representing information differently best achieves them
     * _**Collaborate with individuals/organizations**_ who have domain-specific knowledge to draft proposals
     * _**Create and review Github issues**_ to propose ontology changes to the objects/properties in the Natural Language Glossary based on Gaps, ambiguities, and improvements noted by Mappers
       * Proposals have a default voting duration of 2 months for the CASE community to vote on which option they support for the data representation
@@ -38,7 +38,7 @@ You will be added to the respective Github Team and resources.
 
 ### Adopters
   * Responsibilities
-    * _**Have**_ an understanding of their use cases
+    * _**Have an understanding**_ of their use cases
     * _**Collaborate with Mappers**_ to map objects in their tools to CASE objects
     * _**Integrate**_ the CASE API into their tool
     * _**Create Github issues**_ for bugs in the CASE API and support tools, or that are tool-specific
