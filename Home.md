@@ -21,17 +21,17 @@ You will be added to the respective Github Team and resources.
 
 ### Ontologists
   * Responsibilities
-    * _**Have**_ a _deep_ understanding of the goals of CASE and how representing information differently best achieves them
-    * _**Collaborate**_ with individuals and organizations who have domain-specific knowledge to draft proposals
+    * _**Have a deep understanding**_ of the goals of CASE and how representing information differently best achieves them
+    * _**Collaborate with individuals/organizations**_ who have domain-specific knowledge to draft proposals
     * _**Create and review Github issues**_ to propose ontology changes to the objects/properties in the Natural Language Glossary based on Gaps, ambiguities, and improvements noted by Mappers
       * Proposals have a default voting duration of 2 months for the CASE community to vote on which option they support for the data representation
   * [Ontology Guide](Ontology-Contribution)
 
 ### Mappers
   * Responsibilities
-    * _**Have**_ an understanding of which CASE objects should be used to represent which types of information
+    * _**Have an understanding**_ of which CASE objects should be used to represent which types of information
     * _**Map**_ internal/proprietary objects from Adopters' tools to the correct CASE objects (while guiding namespace usage)
-    * _**Collaborate**_ with Adopters to note inadequacies for Ontologists to review
+    * _**Collaborate with Adopters**_ to note inadequacies for Ontologists to review
     * _**Create Github issues**_ for inadequacies so that CASE community discussion can occur
       * Discussions continue until possible options are identified for representing the data, then a proposal is put forth by the Ontologists team
   * [Mapping Guide](Mapping-Contribution)
@@ -39,7 +39,7 @@ You will be added to the respective Github Team and resources.
 ### Adopters
   * Responsibilities
     * _**Have**_ an understanding of their use cases
-    * _**Collaborate**_ with Mappers to map objects in their tools to CASE objects
+    * _**Collaborate with Mappers**_ to map objects in their tools to CASE objects
     * _**Integrate**_ the CASE API into their tool
     * _**Create Github issues**_ for bugs in the CASE API and support tools, or that are tool-specific
       * Partake in discussions on Github issues concerning data representation as CASE community members; Note that only Mappers or Ontologists should make Github issues for ontology changes that are not tool-specific; If a member of your organization is contributing to CASE ontology development because of domain-specific knowledge they should do this via emailing cyberinvestigationexpress@gmail.com to join the Ontologists team, or discuss one-on-one so that Ontologists and Mappers can shepherd the concept through. 
