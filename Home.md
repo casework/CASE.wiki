@@ -50,7 +50,7 @@ You will be added to the respective Github Team and resources.
 
 Before you post a Github issue or send an email ensure you've done this checklist:
 
-1. [Determined scope](#what-are-you-interested-in) of your task. It is not necessary for most parties to understand all aspects of the ontology, mapping methods, and supporting tools.
+1. [Determined scope](#determine-scope-and-get-started) of your task. It is not necessary for most parties to understand all aspects of the ontology, mapping methods, and supporting tools.
 
 2. Familiarize yourself with the [labels](../labels) and search the [Issues tab](../issues).
 *Note that all but the red `Project` labels are found in all [`ucoProject`](https://github.com/ucoProject) repositories.*
