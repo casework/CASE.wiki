@@ -6,12 +6,10 @@ Cyber-investigation Analysis Standard Expression (CASE) is a community-developed
 
 The primary motivation for CASE is interoperability - to advance the exchange of cyber-investigation information between tools and organizations. CASE aligns with and extends the Unified Cyber Ontology (UCO).
 
-See the website for [use cases](https://sites.google.com/view/casework/uses) and the image below for the project roadmap.
+See the website for [use cases](https://sites.google.com/view/casework/uses) and the image below ([PDF](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v1.pdf)) for the project roadmap.
 
 
 ![CASE-UCO Roadmap](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v1.jpg)
-
-{ [PDF version of above roadmap](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v1.pdf) }
 
 
 # Determine scope and get started:
