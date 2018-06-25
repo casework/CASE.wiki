@@ -19,7 +19,7 @@ It is unnecessary to know everything about the ontology if focused on domain-spe
 Afterward, request to join the community by emailing cyberinvestigationexpress@gmail.com.
 You will be added to the respective Github Team and resources.
 
-## Ontologists
+### Ontologists
   * Responsibilities
     * _**Have**_ a _deep_ understanding of the goals of CASE and how representing information differently best achieves them
     * _**Create Github issues**_ to propose ontology changes to the objects/properties in the Natural Language Glossary based on Gaps, ambiguities, and improvements noted by Mappers
@@ -28,7 +28,7 @@ You will be added to the respective Github Team and resources.
       * Proposals have a default voting duration of 2 months for the CASE community to vote on which option they support for the data representation
   * [Ontology Guide](Ontology-Contribution)
 
-## Mappers
+### Mappers
   * Responsibilities
     * _**Have**_ an understanding of which CASE objects should be used to represent which types of information
     * _**Collaborate**_ with Adopters to map the internal/proprietary objects from their tools to the correct CASE objects
@@ -38,7 +38,7 @@ You will be added to the respective Github Team and resources.
       * Discussions continue until possible options are identified for representing the data, then a proposal is put forth by the Ontologists team
   * [Mapping Guide](Mapping-Contribution)
 
-## Adopters
+### Adopters
   * Responsibilities
     * _**Have**_ an understanding of their use cases
     * _**Collaborate**_ with Mappers to map objects in their tools to CASE objects
