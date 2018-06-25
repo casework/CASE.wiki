@@ -40,8 +40,9 @@ You will be added to the respective Github Team and resources.
 
 * Adopters
   * Responsibilities
-    * _**Have**_ an understanding of their use cases and work with Mappers to create a CASE mapping of their tools
-    * _**Work**_ to integrate the CASE API into their tool to export data in proper JSON-LD (the default format)
+    * _**Have**_ an understanding of their use cases
+    * _**Collaborate** with Mappers to map CASE objects to objects in their tool
+    * _**Work**_ to integrate the CASE API into their tool
     * _**Create Github issues**_ for bugs in the CASE API and support tools, or that are tool-specific
       * Partake in discussions on Github issues concerning data representation as CASE community members; Note that only Mappers or Ontologists should make Github issues for ontology changes that are not tool-specific; If a member of your organization is contributing to CASE ontology development because of domain-specific knowledge they should do this via emailing cyberinvestigationexpress@gmail.com to join the Ontologists team, or discuss one-on-one so that Ontologists and Mappers can shepherd the concept through. 
   * [Adoption Guide](Adoption)
