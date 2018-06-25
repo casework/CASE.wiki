@@ -21,27 +21,27 @@ You will be added to the respective Github Team and resources.
 
 * Ontologists
   * Responsibilities
-    * **have**a deep understanding of the goals of CASE and how representing information differently best achieves them
-    * **create Github issues** to propose ontology changes to the objects/properties in the Natural Language Glossary based on gaps, ambiguities, and improvements noted by Mappers
-    * **review and approve** ontology proposals put forth via Github issues (proposals have a default voting duration of 2 months for the CASE community to vote on which option they support for the data representation)
+    * _**have**_ a deep understanding of the goals of CASE and how representing information differently best achieves them
+    * _**create Github issues**_ to propose ontology changes to the objects/properties in the Natural Language Glossary based on gaps, ambiguities, and improvements noted by Mappers
+    * _**review and approve**_ ontology proposals put forth via Github issues (proposals have a default voting duration of 2 months for the CASE community to vote on which option they support for the data representation)
   * [Ontology Guide](Ontology-Contribution)
 
 * Mappers
   * Responsibilities
-    * **have** an understanding of which CASE objects should be used to represent which types of information
-    * **work** with Adopters to map the internal/proprietary objects from their tools to the correct CASE objects
-    * **work** with Adopters to note inadequacies for Ontologists to review
-    * **work** to guide Adopters to use namespaces appropriately
-    * **create Github issues** for inadequacies so that CASE community discussion can occur
+    * _**have**_ an understanding of which CASE objects should be used to represent which types of information
+    * _**work**_ with Adopters to map the internal/proprietary objects from their tools to the correct CASE objects
+    * _**work**_ with Adopters to note inadequacies for Ontologists to review
+    * _**work**_ to guide Adopters to use namespaces appropriately
+    * _**create Github issues**_ for inadequacies so that CASE community discussion can occur
       * discussions continue until possible options are identified for representing the data, then a proposal is created in another Github issue
   * [Mapping Guide](Mapping-Contribution)
 
 * Adopters
   * Responsibilities
-    * have an understanding of their use cases and work with Mappers to create a CASE mapping of their tools
-    * work to integrate the CASE API into their tool to export data in proper JSON-LD (the default format)
-    * create Github issues for bugs in the CASE API and support tools
-    * partake in discussions on Github issues concerning data representation as CASE community members
+    * _**have**_ an understanding of their use cases and work with Mappers to create a CASE mapping of their tools
+    * _**work**_ to integrate the CASE API into their tool to export data in proper JSON-LD (the default format)
+    * _**create Github issues**_ for bugs in the CASE API and support tools
+    * _**partake in discussions**_ on Github issues concerning data representation as CASE community members
   * [Adoption Guide](Adoption)
 
 
