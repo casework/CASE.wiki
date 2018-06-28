@@ -55,3 +55,8 @@ Before you post a Github issue or send an email ensure you've done this checklis
 
 2. Familiarize yourself with the [labels](../labels) and search the [Issues tab](../issues).
 *Note that all but the red `Project` labels are found in all [`ucoProject`](https://github.com/ucoProject) repositories.*
+
+
+# License
+
+<TBD shortly>
