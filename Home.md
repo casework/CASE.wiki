@@ -11,6 +11,10 @@ See the website for [use cases](https://sites.google.com/view/casework/uses) and
 
 ![CASE-UCO Roadmap](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v1.jpg)
 
+### Some Quick Links
+
+[Experimental Draft Ontology (OWL)](case.ttl) | [Natural Language Glossary](case-v0.1.0-natural-language-glossary.html) | [Releases](https://github.com/ucoProject/CASE/releases)
+
 
 # Determine scope and get started:
 
