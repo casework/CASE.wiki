@@ -45,7 +45,7 @@ You will be added to the respective Github Team and resources.
     * _**Have an understanding**_ of their use cases
     * _**Collaborate with Mappers**_ to map objects in their tools to CASE objects
     * _**Integrate**_ the CASE API into their tool
-    * _**Create Github issues**_ for bugs in the CASE API and support tools, or that are tool-specific
+    * _**Create Github issues**_ for bugs in the CASE API and supporting tools, or that are tool-specific
       * Partake in discussions on Github issues concerning data representation as CASE community members
       * If a member of your organization is contributing to CASE ontology development because of domain-specific knowledge they should do this via emailing cyberinvestigationexpress@gmail.com to join the Ontologists team, or discuss one-on-one so that Ontologists and Mappers can shepherd the concept through (only Mappers or Ontologists should make Github issues for something not tool-specific)
   * [Adoption Guide](Adoption)
