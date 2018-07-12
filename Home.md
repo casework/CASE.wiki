@@ -33,7 +33,7 @@ You will be added to the respective Github Team and resources.
 
 ### Mappers
   * Responsibilities
-    * _**Have an understanding**_ of which CASE objects should be used to represent which types of information
+    * _**Have an understanding**_ of which CASE objects should be used to represent which types of information and when unsure differ to Ontologists
     * _**Collaborate with Adopters**_ to note inadequacies for Ontologists to review
     * _**Map**_ internal/proprietary objects from Adopters' tools to the correct CASE objects (while guiding namespace usage)
     * _**Create Github issues**_ for inadequacies so that CASE community discussion can occur
