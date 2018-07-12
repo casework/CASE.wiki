@@ -27,7 +27,7 @@ You will be added to the respective Github Team and resources.
   * Responsibilities
     * _**Have a deep understanding**_ of the goals of CASE and how representing information differently best achieves them
     * _**Collaborate with individuals/organizations**_ who have domain-specific knowledge to draft proposals
-    * _**Create and review Github issues**_ to propose ontology changes to the objects/properties in the Natural Language Glossary based on Gaps, ambiguities, and improvements noted by Mappers
+    * _**Create and review Github issues**_ to propose ontology changes to the objects/properties in the Natural Language Glossary based on gaps, ambiguities, and improvements noted by Mappers
       * Proposals have a default voting duration of 2 months for the CASE community to vote on which option they support for the data representation
   * [Ontology Guide](Ontology-Contribution)
 
