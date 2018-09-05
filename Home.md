@@ -83,4 +83,4 @@ Before you post a Github issue or send an email ensure you've done this checklis
 
 # License
 
-<TBD shortly>
+Formalization of licensing is in the works as well as a Governing Model. At this time Apache2 license is planned to be used.
