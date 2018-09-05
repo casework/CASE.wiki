@@ -11,10 +11,30 @@ See the website for [use cases](https://sites.google.com/view/casework/uses) and
 
 ![CASE-UCO Roadmap](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v1.jpg)
 
-### Some Quick Links
+# Navigation of _ucoProject_
+
+### Supporting Tools
+  - [Python API](https://github.com/ucoProject/CASE-Python-API) - use for adoption
+  - [RDFDiff](https://github.com/ucoProject/RDFDiff) - use to compare glossary terms between CASE and custom data models (must be ingestible into Python _rdflib_)
+
+### Mappings
+  - [All Public Tools](https://github.com/ucoProject/CASE-Mappings)
+  - All Private Tools - email cyberinvestigationexpress@gmail.com
+
+### Proof-of-Concept Tool Integrations
+  - [Plaso](https://github.com/ucoProject/CASE-Plaso-Implementation)
+  - [Volatility](https://github.com/ucoProject/CASE-Volatility-Implementation)
+
+### Ontological Exploration Tools
+  - Protégé (https://protege.stanford.edu) - graph visualizations, Javadoc generation, etc.
+  - Ontospy (https://github.com/lambdamusic/Ontospy) - CLI interface for stepping through tree visualizations of ontologies
+
+### Contributing Towards Discussion
+  - Core/active members are encouraged to read the [Wiki tab](https://github.com/ucoProject/CASE/wiki) for understanding of roles and workflow/organization. However, if desiring to simply add your two-cents on ontology evolution please visit the [Issues tab](https://github.com/ucoProject/CASE/issues) and filter on the `Community-FeedbackNeeded` and `Community-Vote` labels (all labels found [here](https://github.com/ucoProject/CASE/labels)).
+
+### Some Other Quick Links (possibly outdated)
 
 [Experimental Draft Ontology (OWL)](case.ttl) | [Natural Language Glossary](case-v0.1.0-natural-language-glossary.html) | [Releases](https://github.com/ucoProject/CASE/releases)
-
 
 # Determine scope and get started:
 
