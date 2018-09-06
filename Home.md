@@ -1,6 +1,6 @@
 ### **This Wiki is a draft and not yet "stable."**
 
-# Jump List
+# Table of Contents
 * [What is CASE and why use it?](#what-is-case-and-why-use-it)
 * [Navigation of _ucoProject_](#navigation-of-ucoproject)
 * [Determine scope and get started](#determine-scope-and-get-started)
