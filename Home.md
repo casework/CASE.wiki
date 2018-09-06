@@ -82,6 +82,6 @@ Before you post a Github issue or send an email ensure you've done this checklis
 *All but the red `Project` labels are found in every [`ucoProject`](https://github.com/ucoProject) repository.*
 
 
-# License
+# License and Governance
 
 Formalization of licensing is in the works as well as a Governing Model. At this time Apache2 license is planned to be used.
