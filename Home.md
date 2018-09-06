@@ -1,4 +1,4 @@
-# **This Wiki is a draft and not yet "stable."**
+### **This Wiki is a draft and not yet "stable."**
 
 # What is CASE and why use it?
 
