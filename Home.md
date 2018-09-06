@@ -14,7 +14,7 @@ See the website for [use cases](https://sites.google.com/view/casework/uses) and
 # Navigation of _ucoProject_
 
 ### Websites and Email
-  - Links sidebar on right side of this page (but if you have a question read [this](#i-have-a-question) first)
+  - Links are in the right sidebar of this page (but if you have a question first read [this](#i-have-a-question))
 
 ### Supporting Tools
   - [Python API](https://github.com/ucoProject/CASE-Python-API) - use for adoption
