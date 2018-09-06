@@ -32,10 +32,6 @@ See the website for [use cases](https://sites.google.com/view/casework/uses) and
 ### Contributing Towards Discussion
   - Core/active members are encouraged to read the [Wiki tab](https://github.com/ucoProject/CASE/wiki) for understanding of roles and workflow/organization. However, if desiring to simply add your two-cents on ontology evolution please visit the [Issues tab](https://github.com/ucoProject/CASE/issues) and filter on the `Community-FeedbackNeeded` and `Community-Vote` labels (all labels found [here](https://github.com/ucoProject/CASE/labels)).
 
-### Some Other Quick Links (possibly outdated)
-
-[Experimental Draft Ontology (OWL)](case.ttl) | [Natural Language Glossary](case-v0.1.0-natural-language-glossary.html) | [Releases](https://github.com/ucoProject/CASE/releases)
-
 # Determine scope and get started:
 
 It is unnecessary to know everything about the ontology if focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the pertinent guide to further understand the details, organization, and workflow of participating in the CASE community under that role. 
