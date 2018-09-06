@@ -13,7 +13,7 @@ See the website for [use cases](https://sites.google.com/view/casework/uses) and
 
 # Navigation of _ucoProject_
 
-### Websites and Email
+### Websites & Email
   - Links are in the right sidebar of this page (but if you have a question first read [this](#i-have-a-question))
 
 ### Supporting Tools
