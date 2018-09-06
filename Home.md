@@ -21,7 +21,7 @@ See the website for [use cases](https://sites.google.com/view/casework/uses) and
   - [RDFDiff](https://github.com/ucoProject/RDFDiff) - use to compare glossary terms between CASE and custom data models (must be ingestible into Python _rdflib_)
 
 ### Mappings
-  - [Examples from this resository](https://github.com/ucoProject/CASE#examples-in-this-repository)
+  - [Examples in this resository](https://github.com/ucoProject/CASE#examples-in-this-repository)
   - [All Public Tools](https://github.com/ucoProject/CASE-Mappings)
   - All Private Tools - email cyberinvestigationexpress@gmail.com
 
