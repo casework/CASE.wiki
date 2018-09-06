@@ -2,9 +2,10 @@
 * [What is CASE and why use it?](#what-is-case-and-why-use-it)
 * [Navigation of _ucoProject_](#navigation-of-ucoproject)
 * [Determine scope and get started:](#determine-scope-and-get-started)
-  * [Ontology Guide](https://github.com/ucoProject/CASE/wiki/Ontology-Guide)
-  * [Mapping Guide](https://github.com/ucoProject/CASE/wiki/Mapping-Guide)
-  * [Adoption Guide](https://github.com/ucoProject/CASE/wiki/Adoption-Guide)
+  * [Ontologists](#ontologists)
+  * [Mappers](#mappers)
+  * [Adopters](#adopters)
+  * [Discussion](#discussion)
 * [I have a question!](#i-have-a-question)
 * [Governance/licensing](#governancelicensing)
 
