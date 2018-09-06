@@ -32,8 +32,6 @@ See the website for [use cases](https://sites.google.com/view/casework/uses) and
   - Protégé (https://protege.stanford.edu) - graph visualizations, Javadoc generation, etc.
   - Ontospy (https://github.com/lambdamusic/Ontospy) - CLI interface for stepping through tree visualizations of ontologies
 
-### Contributing Towards Discussion
-  - Core/active members are encouraged to read the [Wiki tab](https://github.com/ucoProject/CASE/wiki) for understanding of roles and workflow/organization. However, if desiring to simply add your two-cents on ontology evolution please visit the [Issues tab](https://github.com/ucoProject/CASE/issues) and filter on the `Community-FeedbackNeeded` and `Community-Vote` labels (all labels found [here](https://github.com/ucoProject/CASE/labels)).
 
 # Determine scope and get started:
 
@@ -68,6 +66,9 @@ You will be added to the respective Github Team and resources.
       * Partake in discussions on Github issues concerning data representation as CASE community members
       * If a member of your organization is contributing to CASE ontology development because of domain-specific knowledge they should do this via emailing cyberinvestigationexpress@gmail.com to join the Ontologists team, or discuss one-on-one so that Ontologists and Mappers can shepherd the concept through (only Mappers or Ontologists should make Github issues for something not tool-specific)
   * [Adoption Guide](Adoption-Guide)
+
+### Contributing Towards Discussion
+  * Core/active members are should've read the above for understanding of roles and workflow/organization. However, if desiring to simply add your two-cents on ontology evolution please visit the [Issues tab](https://github.com/ucoProject/CASE/issues) and filter on the `Community-FeedbackNeeded` and `Community-Vote` labels (all labels found [here](https://github.com/ucoProject/CASE/labels))
 
 
 # I have a question!
