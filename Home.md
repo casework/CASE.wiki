@@ -1,5 +1,12 @@
 ### **This Wiki is a draft and not yet "stable."**
 
+# Jump List
+* [What is CASE and why use it?](#what-is-case-and-why-use-it)
+* [Navigation of _ucoProject_](#navigation-of-ucoproject)
+* [Determine scope and get started](#determine-scope-and-get-started)
+* [I have a question!](#i-have-a-question)
+* [Governance/licensing](#governancelicensing)
+
 # What is CASE and why use it?
 
 Cyber-investigation Analysis Standard Expression (CASE) is a community-developed specification language, which is intended to serve the needs of the broadest possible range of cyber-investigation domains, including digital forensic science, incident response, counter-terrorism, criminal justice, forensic intelligence and situational awareness.
