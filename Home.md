@@ -35,8 +35,8 @@ See the website for [use cases](https://sites.google.com/view/casework/uses) and
   - All Private Tools - email cyberinvestigationexpress@gmail.com
 
 ### Proof-of-Concept Tool Integrations
-  - [Plaso](https://github.com/ucoProject/CASE-Plaso-Implementation) (not currently ontology compliant)
-  - [Volatility](https://github.com/ucoProject/CASE-Volatility-Implementation) (not currently ontology compliant)
+  - [Plaso](https://github.com/ucoProject/CASE-Plaso-Implementation) (not currently ontology-compliant)
+  - [Volatility](https://github.com/ucoProject/CASE-Volatility-Implementation) (not currently ontology-compliant)
 
 ### Ontological Exploration Tools
   - Protégé (https://protege.stanford.edu) - graph visualizations, Javadoc generation, etc.
