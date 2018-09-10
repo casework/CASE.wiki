@@ -25,7 +25,7 @@ See the website for [use cases](https://sites.google.com/view/casework/uses) and
 ### Websites & Email
   - Links are in the right sidebar of this page (but if you have a question first read [this](#i-have-a-question))
 
-### Supporting Tools
+### Framework Tools
   - [Python API](https://github.com/ucoProject/CASE-Python-API) - use for adoption
   - [RDFDiff](https://github.com/ucoProject/RDFDiff) - use to compare glossary terms between CASE and custom data models (must be ingestible into Python _rdflib_)
 
