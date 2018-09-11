@@ -20,7 +20,7 @@ See the website for [use cases](https://sites.google.com/view/casework/uses) and
 
 ![CASE-UCO Roadmap](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v1.jpg)
 
-# Navigation of _ucoProject_
+# Navigation of [_ucoProject_](https://github.com/ucoProject)
 
 ### Websites & Email
   - Links are in the right sidebar of this page (but if you have a question first read [this](#i-have-a-question))
