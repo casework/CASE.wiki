@@ -1,3 +1,6 @@
+# Latest CASE
+**CASE has had updates that are not merged into the `master` branch of the `ucoProject/CASE` repository yet.**
+
 # Table of Contents
 * [What is CASE and why use it?](#what-is-case-and-why-use-it)
 * [Navigation of _ucoProject_](#navigation-of-ucoproject)
