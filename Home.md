@@ -1,4 +1,4 @@
-# Latest CASE
+# NOTE
 **CASE has had updates that are not merged into the `master` branch of the `ucoProject/CASE` repository yet. We are working on merging the `cyberinvestigationexpress` and `sbarnum` branches.**
 
 # Table of Contents
