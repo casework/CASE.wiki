@@ -1,5 +1,5 @@
 # Latest CASE
-**CASE has had updates that are not merged into the `master` branch of the `ucoProject/CASE` repository yet.**
+**CASE has had updates that are not merged into the `master` branch of the `ucoProject/CASE` repository yet. We are working on merging the `cyberinvestigationexpress` and `sbarnum` branches.**
 
 # Table of Contents
 * [What is CASE and why use it?](#what-is-case-and-why-use-it)
