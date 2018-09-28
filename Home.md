@@ -18,7 +18,16 @@ Cyber-investigation Analysis Standard Expression (CASE) is a community-developed
 
 The primary motivation for CASE is interoperability - to advance the exchange of cyber-investigation information between tools and organizations. CASE aligns with and extends the Unified Cyber Ontology ([UCO](https://github.com/ucoProject/UCO)), constraining or renaming components as appropriate. CASE is specified at a semantic level and supports various serializations, but the default serialization for CASE is JSON-LD.
 
-See the website for [use cases](https://sites.google.com/view/casework/uses) and the image below ([PDF](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v2.pdf)) for the project roadmap.
+Uses cases include:
+  - Exchanging a large and diverse set of cyber-investigation information in standardized form while avoiding duplication
+  - Interoperability between systems and tools, allowing for automation, normalization, combination, and correlation
+  - Maintaining provenance at all phases of cyber-investigation lifecycles, including chain of custody
+  - Enhancing tool testing and validation of their results
+  - Controlling access to privileged, proprietary, and personal information (via data markings)
+  - Support for custom or non-standardized structures (enabling tools containing these to still use and share information)
+  - Providing structure to enhance intelligent analysis (e.g. pattern recognition, machine learning, visualization, etc.)
+
+See project roadmap can be seen in the image below ([PDF](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v2.pdf)).
 
 
 ![CASE-UCO Roadmap](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v2.jpg)
