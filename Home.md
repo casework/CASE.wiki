@@ -27,7 +27,7 @@ Its uses cases include:
   - Support for custom or non-standardized structures (enabling tools containing these to still use and share information)
   - Providing structure to enhance intelligent analysis (e.g. pattern recognition, machine learning, visualization, etc.)
 
-The project roadmap can be seen in the image below ([PDF](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v2.pdf)).
+The project roadmap can be seen in the image below ([PDF](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v2.pdf)) (updated quarterly).
 
 
 ![CASE-UCO Roadmap](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v2.jpg)
