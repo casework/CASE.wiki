@@ -29,6 +29,8 @@ Its uses cases include:
   - Support for custom or non-standardized structures (enabling tools containing these to still use and share information)
   - Providing structure to enhance intelligent analysis (e.g. pattern recognition, machine learning, visualization, etc.)
 
+If you are not familiar with ontology, this [Ontology 101](https://protegewiki.stanford.edu/wiki/Ontology101) document can help understand some basics.
+
 The project roadmap, updated quarterly as progress is made, is shown below ([PDF available here](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v2.pdf)).
 
 
