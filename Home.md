@@ -29,8 +29,6 @@ Its uses cases include:
   - Support for custom or non-standardized structures (enabling tools containing these to still use and share information)
   - Providing structure to enhance intelligent analysis (e.g. pattern recognition, machine learning, visualization, etc.)
 
-If you are not familiar with ontology, this [Ontology 101](https://protegewiki.stanford.edu/wiki/Ontology101) document can help understand some basics.
-
 The project roadmap, updated quarterly as progress is made, is shown below ([PDF available here](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v2.pdf)).
 
 
@@ -61,7 +59,9 @@ The project roadmap, updated quarterly as progress is made, is shown below ([PDF
 
 # Determine scope and get started:
 
-It is unnecessary to know everything about the ontology if focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the pertinent guide to further understand the details, organization, and workflow of participating in the CASE community under that role. 
+It is unnecessary to know everything about the ontology if focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the pertinent guide to further understand the details, organization, and workflow of participating in the CASE community under that role.
+
+If not familiar with ontology, this [Ontology 101](https://protegewiki.stanford.edu/wiki/Ontology101) document will help create a conceptual foundation that will enable better communication with the community/teams and clarify the layers of abstraction present between the ontology's specification (structure/design), it's content (vocabulary, represented in Turtle or other formats), and the Python API (usage of the defined vocabulary to create validated objects for import/export into JSON-LD).
 
 Afterward, request to join the community by emailing cyberinvestigationexpress@gmail.com.
 You will be added to the respective Github Team and resources.
