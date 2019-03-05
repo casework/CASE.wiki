@@ -61,7 +61,7 @@ The project roadmap, updated quarterly as progress is made, is shown below ([PDF
 
 It is unnecessary to know everything about the ontology if focused on domain-specific ontology refinement, or mapping/adoption concerning a specific tool. Determine your scope below and then read the pertinent guide to further understand the details, organization, and workflow of participating in the CASE community under that role.
 
-If not familiar with ontology, this [Ontology 101](https://protegewiki.stanford.edu/wiki/Ontology101) document will help create a conceptual foundation that will enable better communication with the community/teams and clarify the layers of abstraction present between the ontology's specification (structure/design), it's content (vocabulary, encoded in Turtle or other formats), and the Python API (usage of the defined vocabulary to create validated objects for import/export into JSON-LD).
+If not familiar with ontology, [this Wikipedia page](https://en.wikipedia.org/wiki/Ontology_components) and [this Ontology 101 document](https://protegewiki.stanford.edu/wiki/Ontology101) will help create a conceptual foundation that will enable better communication with the community/teams and clarify the layers of abstraction present between the ontology's specification (structure/design), it's content (vocabulary, encoded in Turtle or other formats), and the Python API (usage of the defined vocabulary to create validated objects for import/export into JSON-LD).
 
 Afterward, request to join the community by emailing cyberinvestigationexpress@gmail.com.
 You will be added to the respective Github Team and resources.
