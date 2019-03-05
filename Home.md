@@ -55,7 +55,7 @@ The project roadmap, updated quarterly as progress is made, is shown below ([PDF
 ### Ontological Exploration Tools
   - Protégé (https://protege.stanford.edu) - graph visualizations, Javadoc generation, etc.
   - Ontospy (https://github.com/lambdamusic/Ontospy) - CLI interface for stepping through tree visualizations of ontologies
-  - CETIC (CASE member) (https://github.com/cetic/ORS) - POC that is using CASE as a template for testing
+  - CETIC (CASE community member) (https://github.com/cetic/ORS) - POC that is using CASE as a template for an ontology repository system
 
 # Determine scope and get started:
 
