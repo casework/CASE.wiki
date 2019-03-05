@@ -1,6 +1,7 @@
 # What is an ontology?
 
-CASE is an ontology. Ontologies are...
+CASE is an ontology. Here are some basics.
+* [Ontology 101](https://protegewiki.stanford.edu/wiki/Ontology101)
 
 # Responsibilities
 
