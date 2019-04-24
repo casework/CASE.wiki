@@ -29,10 +29,7 @@ Its uses cases include:
   - Support for custom or non-standardized structures (enabling tools containing these to still use and share information)
   - Providing structure to enhance intelligent analysis (e.g. pattern recognition, machine learning, visualization, etc.)
 
-The project roadmap, updated quarterly as progress is made, is shown below ([PDF available here](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v2.pdf)).
-
-
-![CASE-UCO Roadmap](https://github.com/ucoProject/CASE/blob/master/docs/Project-Roadmap-v2.jpg)
+The project roadmap, updated quarterly as progress is made, is shown [on the website](https://caseontology.org/resources/roadmap.html).
 
 # Navigation of [_ucoProject_](https://github.com/ucoProject)
 
