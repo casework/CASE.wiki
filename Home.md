@@ -4,9 +4,9 @@
 
 **Github has a new level of notifications for repository releases. Go to the Watch button in the top right to select Releases Only.**
 
-# THESE SECTIONS ARE BEGINNING TO MOVE TO THE [WEBSITE](https://caseontology.org))
+# Table of Contents (These are being moved to the [website](https://caseontology.org))
 * [What is CASE and why use it?](#what-is-case-and-why-use-it)
-* [Navigation of _ucoProject_](#navigation-of-ucoproject)
+* [Navigation of _casework_](#navigation-of-ucoproject)
 * [Determine scope and get started:](#determine-scope-and-get-started)
   * [Ontologists](#ontologists)
   * [Mappers](#mappers)
