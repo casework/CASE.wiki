@@ -4,4 +4,4 @@
 
 **Github has a new level of notifications for repository releases. Go to the Watch button in the top right to select Releases Only.**
 
-# The contents of the Wiki has moved to the [Getting Started](https://caseontology.org/ontology/start.html) section of the website.
+# The contents of the Wiki has moved to the [Getting Started](https://caseontology.org/ontology/start.html) section of the [website](https://caseontology.org).
